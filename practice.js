@@ -45,4 +45,7 @@ scores.filter((s) => s > 3); // [5, 8] -keep only matching items
 scores.find((s) => s > 3); // 5 - the first matching item
 scores.reduce((sum, s) => sum + s, 0); //18 - boil the array down to one value
 
+console.log(scores.map((s) => s * 2));
+console.log(scores.filter((s) => s > 3));
+console.log(scores.find((s) => s > 3));
 console.log(scores.reduce((sum, s) => sum + s, 0));
