@@ -12,7 +12,16 @@ async function showToDoListMilestone(): Promise<void> {
     return;
   }
   const data: grabToDoListMilestone = await response.json();
-  console.log(data.userId, data.id, data.title, data.completed);
+  console.log(
+    "Let's describe this ToDo. The userID is ",
+    data.userId,
+    "The ID itself is ",
+    data.id,
+    "The Title of the ToDo is ",
+    data.title,
+    "and has it been completed? ",
+    data.completed
+  );
 }
 
 showToDoListMilestone();
