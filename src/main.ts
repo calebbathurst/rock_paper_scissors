@@ -1,16 +1,10 @@
-function greet(name: string): string {
-  return `Hello, ${name}`;
-}
+import { getWinner, CHOICES } from "./game.js";
+import type { Choice } from "./game.js";
 
-interface Player {
-  name: string;
-  score: number;
-}
+const playerChoice: Choice =
+  CHOICES[Math.floor(Math.random() * CHOICES.length)] ?? "rock";
+const computerChoice: Choice =
+  CHOICES[Math.floor(Math.random() * CHOICES.length)] ?? "rock";
 
-type Choice = "rock" | "paper" | "scissors";
-
-const player: Player = { name: "Caleb", score: 0 };
-const pick: Choice = "rock";
-
-console.log(greet(player.name));
-console.log(pick);
+console.log(playerChoice, "vs", computerChoice);
+console.log(getWinner(playerChoice, computerChoice));
